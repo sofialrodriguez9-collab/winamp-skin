@@ -1,0 +1,8 @@
+[Text]
+Normal=#C7B9AF
+Current=#EBD081
+NormalBG=#362D23
+SelectedBG=#926028
+Font=Ms Sans Serif
+mbFG=#C7B9AF
+mbBG=#302921
